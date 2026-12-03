@@ -1,19 +1,19 @@
+a
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=210&section=header&text=Abdullah%20Al%20Mahbub&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full-Stack%20Engineer%20%26%20Cloud%20Architect&descAlignY=58&descSize=16" width="100%" alt="Abdullah Al Mahbub Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=210&section=header&text=Abdullah%20Al%20Mahbub&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26amp%3B%20Mobile%20App%20Developer&descAlignY=58&descSize=16" width="100%" alt="Abdullah Al Mahbub Banner" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=70a5fd&center=true&vCenter=true&multiline=false&width=720&lines=Senior%20Full-Stack%20Engineer%20%26%20Cloud%20Architect;Membangun%20Sistem%20Terdistribusi%20yang%20Cepat%20%26%20Andal;Open%20Source%20Contributor%20%C2%B7%20TypeScript%20%C2%B7%20Go%20%C2%B7%20Kubernetes;Mari%20Berkolaborasi%20untuk%20Dampak%20Nyata" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=70a5fd&center=true&vCenter=true&multiline=false&width=720&lines=Full-Stack%20Web%20%26%20Mobile%20App%20Developer%20%C2%B7%204%2B%20Years%20Exp;Independent%20Builder%20%26%20Founder%20%40%20Jangzen;React%20%C2%B7%20Next.js%20%C2%B7%20React%20Native%20%C2%B7%20Node.js%20%C2%B7%20Supabase;Building%20AI%20API%20Gateways%2C%20Agents%20%26%20Digital%20Products" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abubz&label=PROFILE%20VIEWS&color=70a5fd&style=plastic" alt="Profile Views" />
-  <a href="https://linkedin.com/in/rakapratama-dev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/rakapratama_id" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=plastic&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://rakapratama.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1f2335?style=plastic&logo=googlechrome&logoColor=70a5fd" alt="Portfolio" /></a>
-  <a href="mailto:halo@rakapratama.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=plastic&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Abubz&label=PROFILE%20VIEWS&color=70a5fd&style=for-the-badge" alt="Profile Views" />
+  <a href="https://portofolio.jangzen.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1f2335?style=for-the-badge&logo=googlechrome&logoColor=70a5fd" alt="Portfolio" /></a>
+  <a href="https://github.com/Abubz" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:abub@jangzen.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 
@@ -25,18 +25,18 @@
 
 ```yaml
 name: "Abdullah Al Mahbub"
-role: "Staff Engineer @ Nusantara Tech"
-location: "Subang, Indonesia"
-focus: "Arsitektur microservices & observability platform berskala tinggi"
-learning: "Rust, WebAssembly & Distributed Consensus"
-open_for: "Proyek Open Source Developer Tools & Cloud Infrastructure"
+role: "Independent Developer @ Jangzen (4+ Years Exp)"
+location: "Subang, West Java, Indonesia"
+focus: "Full-Stack Web & Mobile Apps, AI API Gateways (Combro AI) & AI Agents"
+learning: "AI Agents, Automation & Creative AI Software Development"
+open_for: "International remote opportunities, freelance & AI-powered products"
 ```
 
-- 🔭 **Currently Working On:** Arsitektur microservices & observability platform berskala tinggi
-- 🌱 **Currently Learning:** Rust, WebAssembly & Distributed Consensus
-- 🤝 **Open to Collaborate:** Proyek Open Source Developer Tools & Cloud Infrastructure
-- 📍 **Based In:** Subang, Indonesia
-- ⚡ **Fun Fact:** Menulis dokumentasi rapi sambil menyeduh kopi tubruk
+- 🔭 **Currently Working On:** Full-Stack Web & Mobile Apps, AI API Gateways (Combro AI) & AI Agents
+- 🌱 **Currently Learning:** AI Agents, Automation & Creative AI Software Development
+- 🤝 **Open to Collaborate:** International remote opportunities, freelance & AI-powered products
+- 📍 **Based In:** Subang, West Java, Indonesia
+- ⚡ **Fun Fact:** SMK PLUS MEKARWANGI (Pengembangan Perangkat Lunak) · Builds end-to-end products independently
 
 
 <p align="center">
@@ -48,33 +48,40 @@ open_for: "Proyek Open Source Developer Tools & Cloud Infrastructure"
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=plastic&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=plastic&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=plastic&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
+
+### Mobile
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
 </p>
 
 ### Database & Cloud
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=plastic&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=plastic&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=plastic&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
 ### DevOps & Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=plastic&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 
@@ -101,13 +108,13 @@ open_for: "Proyek Open Source Developer Tools & Cloud Infrastructure"
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Abubz&theme=tokyonight&no-frame=false&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=Abubz&theme=tokyonight&no-frame=false&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
   </a>
 </p>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abubz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubz&layout=compact&langs_count=8&theme=tokyonight&border_radius=8" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Abubz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8" alt="GitHub Stats" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abubz&layout=compact&langs_count=8&theme=tokyonight&border_radius=8" alt="Top Languages" />
 </div>
 
 <p align="center">
@@ -115,7 +122,7 @@ open_for: "Proyek Open Source Developer Tools & Cloud Infrastructure"
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abubz&theme=tokyo-night&area=true&hide_border=false&radius=8" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Abubz&theme=tokyo-night&area=true&hide_border=false&radius=8" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 
@@ -127,9 +134,12 @@ open_for: "Proyek Open Source Developer Tools & Cloud Infrastructure"
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :---: |
-| **PulseGate API Gateway** | Reverse proxy & rate-limiter latensi rendah berbasis Go dengan metrik Prometheus real-time. | `Go · Redis · Docker` | [Repo](https://github.com/rakapratama-dev/pulsegate) · [Demo](https://pulsegate.dev) |
-| **KopiUI Design System** | Komponen antarmuka React aksesibel (WCAG AA) dengan dukungan penuh Tailwind CSS v4. | `TypeScript · React · Tailwind` | [Repo](https://github.com/rakapratama-dev/kopi-ui) · [Demo](https://kopi-ui.dev) |
-| **Nusantara CLI** | CLI generator untuk bootstrap monorepo TypeScript lengkap dengan CI/CD GitHub Actions. | `Node.js · TypeScript · Actions` | [Repo](https://github.com/rakapratama-dev/nusantara-cli) · [Demo](https://npmjs.com) |
+| **Jangzen** | Independent software development brand and web application ecosystem. | `Next.js · TypeScript · Supabase` | [Repo](https://github.com/Abubz) · [Demo](https://portofolio.jangzen.com) |
+| **Combro AI** | OpenAI-compatible AI gateway with model routing and seamless API integration. | `TypeScript · Node.js · AI API` | [Repo](https://github.com/Abubz) |
+| **Galeri Belajar** | Educational web application built for accessible digital learning. | `React · Next.js · Tailwind CSS` | [Repo](https://github.com/Abubz) |
+| **Al-Falah** | Educational institution web application and digital information platform. | `Next.js · PostgreSQL · Tailwind` | [Repo](https://github.com/Abubz) |
+| **Attendance Management System** | Employee attendance tracking and shift management application. | `React · Node.js · PostgreSQL` | [Repo](https://github.com/Abubz) |
+| **AI Animation Studio** | Experimental AI-powered animation and creative software development projects. | `React · TypeScript · AI Integration` | [Repo](https://github.com/Abubz) |
 
 
 <p align="center">
