@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=210&section=header&text=Abdullah%20Al%20Mahbub&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full-Stack%20Engineer%20%26%20Cloud%20Architect&descAlignY=58&descSize=16" width="100%" alt="Abdullah Al Mahbub Banner" />
-</div>
-
-<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=210&section=header&text=Abdullah%20Al%20Mahbub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20App%20Developer&descAlignY=58&descSize=16" width="100%" alt="Abdullah Al Mahbub Banner" />
 
