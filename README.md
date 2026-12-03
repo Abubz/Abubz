@@ -107,21 +107,17 @@ open_for: "International remote opportunities, freelance & AI-powered products"
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-trophies.vercel.app/?username=Abubz&theme=tokyonight&no-frame=false&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=Abubz&theme=tokyonight&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C&no-frame=false&no-bg=false&margin-w=12&margin-h=8&column=4" alt="GitHub Trophies" />
   </a>
 </p>
 
-<div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Abubz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8" alt="GitHub Stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abubz&layout=compact&langs_count=8&theme=tokyonight&border_radius=8" alt="Top Languages" />
-</div>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abubz&theme=tokyonight&border_radius=8" alt="GitHub Streak" />
+  <img width="47.5%" src="https://github-stats-extended.vercel.app/api?username=Abubz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=8&card_width=467" alt="GitHub Stats" />
+  <img width="50.3%" src="https://streak-stats.demolab.com?user=Abubz&theme=tokyonight&border_radius=8" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Abubz&theme=tokyo-night&area=true&hide_border=false&radius=8" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Abubz&theme=tokyo-night&area=true&hide_border=false&radius=8" width="98%" alt="GitHub Activity Graph" />
 </p>
 
 
