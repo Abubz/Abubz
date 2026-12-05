@@ -125,6 +125,7 @@ open_for: "International remote opportunities, freelance & AI-powered products"
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=3&section=header" width="100%" alt="Animated Divider" />
 </p>
 
+<!-- 
 ## Featured Projects
 
 | Project | Description | Tech Stack | Links |
@@ -135,7 +136,7 @@ open_for: "International remote opportunities, freelance & AI-powered products"
 | **Al-Falah** | Educational institution web application and digital information platform. | `Next.js · PostgreSQL · Tailwind` | [Repo](https://github.com/Abubz) |
 | **Attendance Management System** | Employee attendance tracking and shift management application. | `React · Node.js · PostgreSQL` | [Repo](https://github.com/Abubz) |
 | **AI Animation Studio** | Experimental AI-powered animation and creative software development projects. | `React · TypeScript · AI Integration` | [Repo](https://github.com/Abubz) |
-
+-->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=3&section=header" width="100%" alt="Animated Divider" />
