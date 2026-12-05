@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=70a5fd&center=true&vCenter=true&multiline=false&width=760&lines=Full-Stack%20Web%20%26%20Mobile%20App%20Developer%20%C2%B7%204%2B%20Years%20Exp;Independent%20Builder%20%26%20Founder%20%40%20Jangzen;React%20%C2%B7%20Next.js%20%C2%B7%20React%20Native%20%C2%B7%20Node.js%20%C2%B7%20Supabase;Building%20AI%20API%20Gateways%2C%20Agents%20%26%20Digital%20Products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=70a5fd&center=true&vCenter=true&multiline=false&width=760&lines=Full-Stack%20Web%20%26%20Mobile%20App%20Developer%20%C2%B7%205%2B%20Years%20Exp;Independent%20Builder%20%26%20Founder%20%40%20Jangzen;React%20%C2%B7%20Next.js%20%C2%B7%20React%20Native%20%C2%B7%20Node.js%20%C2%B7%20Supabase;Building%20AI%20API%20Gateways%2C%20Agents%20%26%20Digital%20Products" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ```yaml
 name: "Abdullah Al Mahbub"
-role: "Independent Developer @ Jangzen (4+ Years Exp)"
+role: "Independent Developer @ Jangzen (5+ Years Exp)"
 location: "Subang, West Java, Indonesia"
 focus: "Full-Stack Web & Mobile Apps, AI API Gateways (Combro AI) & AI Agents"
 learning: "AI Agents, Automation & Creative AI Software Development"
