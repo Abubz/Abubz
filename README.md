@@ -2,6 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=190&section=header&text=Abdullah%20Al%20Mahbub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Web%20%26amp%3B%20Mobile%20App%20Developer&descAlignY=58&descSize=20" width="100%" alt="Abdullah Al Mahbub Banner" />
 </div>
 
+# Abubz
+
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=70a5fd&center=true&vCenter=true&multiline=false&width=760&lines=Full-Stack%20Web%20%26%20Mobile%20App%20Developer%20%C2%B7%205%2B%20Years%20Exp;Independent%20Builder%20%26%20Founder%20%40%20Jangzen;React%20%C2%B7%20Next.js%20%C2%B7%20React%20Native%20%C2%B7%20Node.js%20%C2%B7%20Supabase;Building%20AI%20API%20Gateways%2C%20Agents%20%26%20Digital%20Products" alt="Typing SVG" />
@@ -19,6 +22,10 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=3&section=header" width="100%" alt="Animated Divider" />
 </p>
+
+## Ringkasan
+
+Repositori profil GitHub Abdullah Al Mahbub: banner, ringkasan diri, tech stack, animasi kontribusi, dan daftar proyek unggulan.
 
 ## About Me
 
@@ -126,7 +133,7 @@ open_for: "International remote opportunities, freelance & AI-powered products"
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=3&section=header" width="100%" alt="Animated Divider" />
 </p>
 
-<!-- 
+<!--
 ## Featured Projects
 
 | Project | Description | Tech Stack | Links |
@@ -150,3 +157,7 @@ open_for: "International remote opportunities, freelance & AI-powered products"
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27%2C50%3A3b4261%2C100%3A70a5fd&height=115&section=footer" width="100%" alt="Footer Wave" />
 </div>
+
+---
+
+Dibuat dan dikelola oleh [Abubz](https://github.com/Abubz).
